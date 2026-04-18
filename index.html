@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Popup Flow</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button onclick="openPopup1()">Click Me</button>
+
+<!-- Popup 1 -->
+<div class="popup" id="popup1">
+  <div class="popup-content">
+    <h2>Such a good boy!🐶</h2>
+    <p>Click Next</p>
+    <button class="close" onclick="goToPopup2()">Next</button>
+  </div>
+</div>
+
+<!-- Popup 2 -->
+<div class="popup" id="popup2">
+  <div class="popup-content">
+    <h2>Choose correct answer</h2>
+    <p>Would you rather save 1 person you love or save 100 strangers?</p>
+
+    <button class="black-btn" onclick="goToPopup3('I dont care im just asking')">1</button>
+    <button class="black-btn" onclick="goToPopup3('I dont care im just asking')">100</button>
+
+  </div>
+</div>
+
+<!-- Popup 3 -->
+<div class="popup" id="popup3">
+  <div class="popup-content">
+    <h2>Doesn't matter!</h2>
+    <p id="popup3-text"></p>
+
+    <button class="close" onclick="goToPopup4()">Next</button>
+  </div>
+</div>
+
+<!-- Popup 4 -->
+<div class="popup" id="popup4">
+  <div class="popup-content">
+    <h2>Here's your reward</h2>
+    <p>Thanks for participating</p>
+
+    <button class="close" onclick="finishAndGo()">Finish</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
